@@ -1,0 +1,61 @@
+Architecture:                i686
+  CPU op-mode(s):            32-bit
+  Address sizes:             32 bits physical, 32 bits virtual
+  Byte Order:                Little Endian
+CPU(s):                      1
+  On-line CPU(s) list:       0
+Vendor ID:                   GenuineIntel
+  Model name:                Pentium III (Katmai)
+    CPU family:              6
+    Model:                   7
+    Thread(s) per core:      1
+    Core(s) per socket:      1
+    Socket(s):               1
+    Stepping:                3
+    BogoMIPS:                2000.00
+    Flags:                   fpu pse tsc msr pae cx8 sep pge cmov clflush mmx fx
+                             sr sse sse2 nx constant_tsc tsc_reliable cpuid tsc_
+                             known_freq pni popcnt rdrand hypervisor pti erms
+Virtualization features:     
+  Hypervisor vendor:         VMware
+  Virtualization type:       full
+Caches (sum of all):         
+  L1d:                       32 KiB (1 instance)
+  L1i:                       32 KiB (1 instance)
+  L2:                        6 MiB (1 instance)
+NUMA:                        
+  NUMA node(s):              1
+  NUMA node0 CPU(s):         0
+Vulnerabilities:             
+  Gather data sampling:      Not affected
+  Indirect target selection: Vulnerable
+  Itlb multihit:             KVM: Mitigation: VMX unsupported
+  L1tf:                      Mitigation; PTE Inversion
+  Mds:                       Vulnerable: Clear CPU buffers attempted, no microco
+                             de; SMT Host state unknown
+  Meltdown:                  Mitigation; PTI
+  Mmio stale data:           Unknown: No mitigations
+  Reg file data sampling:    Not affected
+  Retbleed:                  Not affected
+  Spec rstack overflow:      Not affected
+  Spec store bypass:         Vulnerable
+  Spectre v1:                Mitigation; usercopy/swapgs barriers and __user poi
+                             nter sanitization
+  Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling
+                             ; PBRSB-eIBRS Not affected; BHI Retpoline
+  Srbds:                     Not affected
+  Tsa:                       Not affected
+  Tsx async abort:           Not affected
+  Vmscape:                   Not affected
+               total        used        free      shared  buff/cache   available
+Mem:           216Mi        43Mi       175Mi        30Mi        30Mi       172Mi
+Swap:             0B          0B          0B
+NAME SIZE TYPE ROTA MODEL
+sda   64M disk    1 v86 ATA HD      
+Linux portfolio-lab 6.12.120-0-virt #1-Alpine SMP PREEMPT_DYNAMIC 2026-12-01 07:36:55 i686 Linux
+NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.22.8
+PRETTY_NAME="Alpine Linux v3.22"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"

@@ -1,0 +1,27 @@
+$ ls -la ~
+total 0
+drwx------    3 root     root            60 Jan  1  1970 .
+drwxrwxrwt   19 root     root           400 Dec  4 03:32 ..
+drwxr-xr-x    7 root     root           160 Jan  1  1970 DeveloperPortfolio
+
+$ ps aux | head -10
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1 13.3  0.5   1648  1232 ?        S    03:32   0:00 /bin/sh /init
+root         2  0.0  0.0      0     0 ?        S    03:32   0:00 [kthreadd]
+root         3  0.0  0.0      0     0 ?        S    03:32   0:00 [pool_workqueue_release]
+root         4  0.0  0.0      0     0 ?        I<   03:32   0:00 [kworker/R-kvfree_rcu_reclaim]
+root         5  0.0  0.0      0     0 ?        I<   03:32   0:00 [kworker/R-rcu_gp]
+root         6  0.0  0.0      0     0 ?        I<   03:32   0:00 [kworker/R-sync_wq]
+root         7  0.0  0.0      0     0 ?        I<   03:32   0:00 [kworker/R-slub_flushwq]
+root         8  0.0  0.0      0     0 ?        I<   03:32   0:00 [kworker/R-netns]
+root         9  0.0  0.0      0     0 ?        I<   03:32   0:00 [kworker/R-quota_events_unbound]
+
+$ df -h
+Filesystem                Size      Used Available Use% Mounted on
+devtmpfs                 97.0M         0     97.0M   0% /dev
+tmpfs                   108.5M         0    108.5M   0% /tmp
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           216Mi        44Mi       175Mi        30Mi        31Mi       172Mi
+Swap:             0B          0B          0B
