@@ -1,0 +1,12 @@
+System report | Vivan Rajput | roll number withheld | 2026-12-04 03:36:06 UTC
+CPU model: Pentium III (Katmai)
+Physical cores: 1
+Memory: 216Mi total, 41Mi used
+
+Top 3 processes by CPU usage
+   PID   CPU%  COMMAND
+  446  200 ps
+   13 19.0 kworker/u4:0-events_unbound
+    1 12.7 init
+
+Report generated successfully.

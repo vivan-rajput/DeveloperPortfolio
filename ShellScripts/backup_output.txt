@@ -1,0 +1,24 @@
+$ ./ShellScripts/backup.sh ~/DeveloperPortfolio
+Backup successful: backup_2026-12-04_03-36-07.tar.gz (3965 bytes)
+
+Archive listing, archive members, log entry and invalid-input checks
+total 8K     
+-rw-------    1 root     root          70 Dec  4 03:36 backup.log
+-rw-------    1 root     root        3.9K Dec  4 03:36 backup_2026-12-04_03-36-07.tar.gz
+DeveloperPortfolio/
+DeveloperPortfolio/ShellScripts/
+DeveloperPortfolio/ShellScripts/sysinfo.sh
+DeveloperPortfolio/ShellScripts/backup.sh
+DeveloperPortfolio/Screenshots/
+DeveloperPortfolio/Portfolio/
+DeveloperPortfolio/Linux/
+DeveloperPortfolio/Linux/system_profile.md
+DeveloperPortfolio/Linux/hardware_output.txt
+DeveloperPortfolio/Linux/commands_output.txt
+DeveloperPortfolio/API/
+DeveloperPortfolio/.gitignore
+2026-12-04_03-36-07 OK backup_2026-12-04_03-36-07.tar.gz (3965 bytes)
+Usage: ./backup.sh <folder>
+Missing argument exit: 2
+Error: folder does not exist: /no-such-directory
+Missing folder exit: 2
